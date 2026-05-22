@@ -1,0 +1,128 @@
+- generic [ref=e1]:
+  - link "跳至内容" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - navigation "侧边栏":
+        - generic:
+          - generic:
+            - generic:
+              - button "打开边栏":
+                - img
+        - generic:
+          - generic:
+            - link "新聊天":
+              - /url: /
+              - generic:
+                - img
+              - generic: 新聊天
+          - generic:
+            - generic:
+              - generic:
+                - img
+              - generic: 搜索聊天
+          - generic:
+            - link "图片":
+              - /url: /images
+              - generic:
+                - img
+              - generic: 图片
+        - generic:
+          - generic:
+            - button "打开“个人资料”菜单":
+              - generic:
+                - generic:
+                  - img
+      - generic [ref=e10]:
+        - heading "历史聊天记录" [level=2] [ref=e11]
+        - navigation "历史聊天记录" [ref=e13]:
+          - generic [ref=e16]:
+            - link "主页" [ref=e17] [cursor=pointer]:
+              - /url: /
+              - img [ref=e18]
+            - button "关闭边栏" [expanded] [ref=e21]:
+              - img [ref=e22]
+          - list [ref=e25]:
+            - listitem [ref=e26]:
+              - link "新聊天" [ref=e27] [cursor=pointer]:
+                - /url: /
+                - img [ref=e29]
+                - generic [ref=e32]: 新聊天
+            - listitem [ref=e33]:
+              - generic [ref=e34] [cursor=pointer]:
+                - img [ref=e36]
+                - generic [ref=e39]: 搜索聊天
+          - link "图片" [ref=e40] [cursor=pointer]:
+            - /url: /images
+            - img [ref=e42]
+            - generic [ref=e45]: 图片
+          - generic [ref=e46]:
+            - link "应用" [ref=e47] [cursor=pointer]:
+              - /url: /apps
+              - img [ref=e49]
+              - generic [ref=e52]: 应用
+            - generic [ref=e53] [cursor=pointer]:
+              - img [ref=e55]
+              - generic [ref=e58]: 深度研究
+          - generic [ref=e60]:
+            - link "查看套餐和定价" [ref=e61] [cursor=pointer]:
+              - /url: https://openai.com/chatgpt/pricing/
+              - generic [ref=e62]:
+                - img [ref=e64]
+                - text: 查看套餐和定价
+              - img [ref=e67]
+            - generic [ref=e69] [cursor=pointer]:
+              - img [ref=e71]
+              - text: 设置
+            - generic [ref=e73] [cursor=pointer]:
+              - generic [ref=e74]:
+                - img [ref=e76]
+                - generic [ref=e79]: 帮助
+              - img [ref=e81]
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - paragraph [ref=e85]: 获取为你量身定制的回复
+              - paragraph [ref=e86]: 登录以获取基于已保存聊天的回答，并可创建图片和上传文件。
+            - button "登录" [ref=e88] [cursor=pointer]:
+              - generic [ref=e89]: 登录
+    - generic [ref=e91]:
+      - banner:
+        - button "模型选择器" [ref=e93] [cursor=pointer]:
+          - generic [ref=e94]:
+            - generic [ref=e95]: ChatGPT
+            - img [ref=e96]
+        - generic [ref=e102]:
+          - button "登录" [ref=e103] [cursor=pointer]:
+            - generic [ref=e105]: 登录
+          - button "免费注册" [ref=e106] [cursor=pointer]:
+            - generic [ref=e107]: 免费注册
+      - main [ref=e108]:
+        - generic [ref=e111]:
+          - generic:
+            - generic:
+              - button:
+                - img
+          - generic [ref=e117]:
+            - generic [ref=e121]:
+              - button "添加文件等" [ref=e124] [cursor=pointer]:
+                - img
+              - textbox "与 ChatGPT 聊天" [active] [ref=e127]:
+                - /placeholder: 给“ChatGPT”发送消息
+              - generic [ref=e129]:
+                - button "开始听写" [ref=e130] [cursor=pointer]:
+                  - img
+                - button "启动语音功能" [ref=e134] [cursor=pointer]:
+                  - img [ref=e136]
+                  - generic [ref=e138]: 语音
+            - button [ref=e139]
+            - button [ref=e140]
+          - generic [ref=e145]:
+            - text: 向 AI 聊天机器人 ChatGPT 发送消息即表示，你同意我们的
+            - link "条款" [ref=e146] [cursor=pointer]:
+              - /url: https://openai.com/terms
+            - text: 并已阅读我们的
+            - link "隐私政策" [ref=e147] [cursor=pointer]:
+              - /url: https://openai.com/privacy
+            - text: 。查看 Cookie 首选项。
+  - alert [ref=e148]
+  - status [ref=e149]
