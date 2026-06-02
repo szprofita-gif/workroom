@@ -37,3 +37,12 @@ logs/
 *.bak
 *.swp
 *~
+
+# Local app data (proxy tools, runtime configs, secrets)
+# These live under ~/Library/Application Support/ and must never be committed.
+**/Application Support/io.github.clash-verge-rev.clash-verge-rev/
+**/Application Support/ClashX/
+**/Application Support/Clash Verge/
+**/Application Support/Stash/
+**/Application Support/sing-box/
+**/Library/Logs/Clash*
